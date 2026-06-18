@@ -1,0 +1,197 @@
+﻿Age,Marital Status,Educational Attainment (Highest Level Attended),Number of Persons
+20 - 24,Ever-married,No schooling/‌ Pre-primary,11
+20 - 24,Ever-married,Primary,645
+20 - 24,Ever-married,Lower secondary,2238
+20 - 24,Ever-married,Upper secondary,4753
+20 - 24,Ever-married,Post-secondary: Diploma/‌ Certificate,1160
+20 - 24,Ever-married,Post-secondary: Sub-degree course,1071
+20 - 24,Ever-married,Post-secondary: Degree course,4402
+20 - 24,Never-married,No schooling/‌ Pre-primary,15
+20 - 24,Never-married,Primary,1161
+20 - 24,Never-married,Lower secondary,11198
+20 - 24,Never-married,Upper secondary,49807
+20 - 24,Never-married,Post-secondary: Diploma/‌ Certificate,24044
+20 - 24,Never-married,Post-secondary: Sub-degree course,49475
+20 - 24,Never-married,Post-secondary: Degree course,176234
+25 - 29,Ever-married,No schooling/‌ Pre-primary,256
+25 - 29,Ever-married,Primary,1835
+25 - 29,Ever-married,Lower secondary,12411
+25 - 29,Ever-married,Upper secondary,29085
+25 - 29,Ever-married,Post-secondary: Diploma/‌ Certificate,6505
+25 - 29,Ever-married,Post-secondary: Sub-degree course,7679
+25 - 29,Ever-married,Post-secondary: Degree course,29815
+25 - 29,Never-married,No schooling/‌ Pre-primary,58
+25 - 29,Never-married,Primary,2108
+25 - 29,Never-married,Lower secondary,16316
+25 - 29,Never-married,Upper secondary,76440
+25 - 29,Never-married,Post-secondary: Diploma/‌ Certificate,30432
+25 - 29,Never-married,Post-secondary: Sub-degree course,43839
+25 - 29,Never-married,Post-secondary: Degree course,201628
+30 - 34,Ever-married,No schooling/‌ Pre-primary,180
+30 - 34,Ever-married,Primary,5736
+30 - 34,Ever-married,Lower secondary,34652
+30 - 34,Ever-married,Upper secondary,81999
+30 - 34,Ever-married,Post-secondary: Diploma/‌ Certificate,20056
+30 - 34,Ever-married,Post-secondary: Sub-degree course,20762
+30 - 34,Ever-married,Post-secondary: Degree course,102671
+30 - 34,Never-married,No schooling/‌ Pre-primary,99
+30 - 34,Never-married,Primary,2650
+30 - 34,Never-married,Lower secondary,15923
+30 - 34,Never-married,Upper secondary,73925
+30 - 34,Never-married,Post-secondary: Diploma/‌ Certificate,22583
+30 - 34,Never-married,Post-secondary: Sub-degree course,26834
+30 - 34,Never-married,Post-secondary: Degree course,118958
+35 - 39,Ever-married,No schooling/‌ Pre-primary,345
+35 - 39,Ever-married,Primary,13745
+35 - 39,Ever-married,Lower secondary,65832
+35 - 39,Ever-married,Upper secondary,136992
+35 - 39,Ever-married,Post-secondary: Diploma/‌ Certificate,30182
+35 - 39,Ever-married,Post-secondary: Sub-degree course,27601
+35 - 39,Ever-married,Post-secondary: Degree course,149306
+35 - 39,Never-married,No schooling/‌ Pre-primary,34
+35 - 39,Never-married,Primary,2663
+35 - 39,Never-married,Lower secondary,16817
+35 - 39,Never-married,Upper secondary,54844
+35 - 39,Never-married,Post-secondary: Diploma/‌ Certificate,13567
+35 - 39,Never-married,Post-secondary: Sub-degree course,13050
+35 - 39,Never-married,Post-secondary: Degree course,62765
+40 - 44,Ever-married,No schooling/‌ Pre-primary,606
+40 - 44,Ever-married,Primary,21736
+40 - 44,Ever-married,Lower secondary,90471
+40 - 44,Ever-married,Upper secondary,157931
+40 - 44,Ever-married,Post-secondary: Diploma/‌ Certificate,32211
+40 - 44,Ever-married,Post-secondary: Sub-degree course,22542
+40 - 44,Ever-married,Post-secondary: Degree course,139671
+40 - 44,Never-married,No schooling/‌ Pre-primary,15
+40 - 44,Never-married,Primary,3458
+40 - 44,Never-married,Lower secondary,16375
+40 - 44,Never-married,Upper secondary,43841
+40 - 44,Never-married,Post-secondary: Diploma/‌ Certificate,9112
+40 - 44,Never-married,Post-secondary: Sub-degree course,6923
+40 - 44,Never-married,Post-secondary: Degree course,41719
+45 - 49,Ever-married,No schooling/‌ Pre-primary,936
+45 - 49,Ever-married,Primary,34578
+45 - 49,Ever-married,Lower secondary,109717
+45 - 49,Ever-married,Upper secondary,165078
+45 - 49,Ever-married,Post-secondary: Diploma/‌ Certificate,29636
+45 - 49,Ever-married,Post-secondary: Sub-degree course,19307
+45 - 49,Ever-married,Post-secondary: Degree course,122207
+45 - 49,Never-married,No schooling/‌ Pre-primary,21
+45 - 49,Never-married,Primary,3463
+45 - 49,Never-married,Lower secondary,15511
+45 - 49,Never-married,Upper secondary,39698
+45 - 49,Never-married,Post-secondary: Diploma/‌ Certificate,7075
+45 - 49,Never-married,Post-secondary: Sub-degree course,4936
+45 - 49,Never-married,Post-secondary: Degree course,30826
+50 - 54,Ever-married,No schooling/‌ Pre-primary,8602
+50 - 54,Ever-married,Primary,45451
+50 - 54,Ever-married,Lower secondary,113223
+50 - 54,Ever-married,Upper secondary,177373
+50 - 54,Ever-married,Post-secondary: Diploma/‌ Certificate,26130
+50 - 54,Ever-married,Post-secondary: Sub-degree course,17770
+50 - 54,Ever-married,Post-secondary: Degree course,95539
+50 - 54,Never-married,No schooling/‌ Pre-primary,565
+50 - 54,Never-married,Primary,3989
+50 - 54,Never-married,Lower secondary,14405
+50 - 54,Never-married,Upper secondary,38641
+50 - 54,Never-married,Post-secondary: Diploma/‌ Certificate,5973
+50 - 54,Never-married,Post-secondary: Sub-degree course,4331
+50 - 54,Never-married,Post-secondary: Degree course,23250
+55 - 59,Ever-married,No schooling/‌ Pre-primary,15615
+55 - 59,Ever-married,Primary,80575
+55 - 59,Ever-married,Lower secondary,129523
+55 - 59,Ever-married,Upper secondary,200418
+55 - 59,Ever-married,Post-secondary: Diploma/‌ Certificate,28397
+55 - 59,Ever-married,Post-secondary: Sub-degree course,16993
+55 - 59,Ever-married,Post-secondary: Degree course,76805
+55 - 59,Never-married,No schooling/‌ Pre-primary,1882
+55 - 59,Never-married,Primary,7111
+55 - 59,Never-married,Lower secondary,13146
+55 - 59,Never-married,Upper secondary,34893
+55 - 59,Never-married,Post-secondary: Diploma/‌ Certificate,5094
+55 - 59,Never-married,Post-secondary: Sub-degree course,3487
+55 - 59,Never-married,Post-secondary: Degree course,16843
+60 - 64,Ever-married,No schooling/‌ Pre-primary,23650
+60 - 64,Ever-married,Primary,145425
+60 - 64,Ever-married,Lower secondary,131163
+60 - 64,Ever-married,Upper secondary,167116
+60 - 64,Ever-married,Post-secondary: Diploma/‌ Certificate,28255
+60 - 64,Ever-married,Post-secondary: Sub-degree course,11688
+60 - 64,Ever-married,Post-secondary: Degree course,49187
+60 - 64,Never-married,No schooling/‌ Pre-primary,1727
+60 - 64,Never-married,Primary,10632
+60 - 64,Never-married,Lower secondary,10054
+60 - 64,Never-married,Upper secondary,21514
+60 - 64,Never-married,Post-secondary: Diploma/‌ Certificate,3418
+60 - 64,Never-married,Post-secondary: Sub-degree course,1606
+60 - 64,Never-married,Post-secondary: Degree course,8367
+65 - 69,Ever-married,No schooling/‌ Pre-primary,33257
+65 - 69,Ever-married,Primary,165727
+65 - 69,Ever-married,Lower secondary,104477
+65 - 69,Ever-married,Upper secondary,99217
+65 - 69,Ever-married,Post-secondary: Diploma/‌ Certificate,18045
+65 - 69,Ever-married,Post-secondary: Sub-degree course,7353
+65 - 69,Ever-married,Post-secondary: Degree course,31222
+65 - 69,Never-married,No schooling/‌ Pre-primary,1495
+65 - 69,Never-married,Primary,8817
+65 - 69,Never-married,Lower secondary,6024
+65 - 69,Never-married,Upper secondary,10215
+65 - 69,Never-married,Post-secondary: Diploma/‌ Certificate,1688
+65 - 69,Never-married,Post-secondary: Sub-degree course,783
+65 - 69,Never-married,Post-secondary: Degree course,3915
+70 - 74,Ever-married,No schooling/‌ Pre-primary,34773
+70 - 74,Ever-married,Primary,135009
+70 - 74,Ever-married,Lower secondary,76543
+70 - 74,Ever-married,Upper secondary,70456
+70 - 74,Ever-married,Post-secondary: Diploma/‌ Certificate,12318
+70 - 74,Ever-married,Post-secondary: Sub-degree course,4950
+70 - 74,Ever-married,Post-secondary: Degree course,18290
+70 - 74,Never-married,No schooling/‌ Pre-primary,1598
+70 - 74,Never-married,Primary,5150
+70 - 74,Never-married,Lower secondary,3535
+70 - 74,Never-married,Upper secondary,4881
+70 - 74,Never-married,Post-secondary: Diploma/‌ Certificate,801
+70 - 74,Never-married,Post-secondary: Sub-degree course,483
+70 - 74,Never-married,Post-secondary: Degree course,1964
+75 - 79,Ever-married,No schooling/‌ Pre-primary,32267
+75 - 79,Ever-married,Primary,71962
+75 - 79,Ever-married,Lower secondary,34834
+75 - 79,Ever-married,Upper secondary,32347
+75 - 79,Ever-married,Post-secondary: Diploma/‌ Certificate,5982
+75 - 79,Ever-married,Post-secondary: Sub-degree course,2489
+75 - 79,Ever-married,Post-secondary: Degree course,11118
+75 - 79,Never-married,No schooling/‌ Pre-primary,929
+75 - 79,Never-married,Primary,2142
+75 - 79,Never-married,Lower secondary,721
+75 - 79,Never-married,Upper secondary,1514
+75 - 79,Never-married,Post-secondary: Diploma/‌ Certificate,176
+75 - 79,Never-married,Post-secondary: Sub-degree course,80
+75 - 79,Never-married,Post-secondary: Degree course,581
+80 - 84,Ever-married,No schooling/‌ Pre-primary,38488
+80 - 84,Ever-married,Primary,60327
+80 - 84,Ever-married,Lower secondary,22085
+80 - 84,Ever-married,Upper secondary,21040
+80 - 84,Ever-married,Post-secondary: Diploma/‌ Certificate,5564
+80 - 84,Ever-married,Post-secondary: Sub-degree course,1957
+80 - 84,Ever-married,Post-secondary: Degree course,11387
+80 - 84,Never-married,No schooling/‌ Pre-primary,889
+80 - 84,Never-married,Primary,1368
+80 - 84,Never-married,Lower secondary,610
+80 - 84,Never-married,Upper secondary,862
+80 - 84,Never-married,Post-secondary: Diploma/‌ Certificate,133
+80 - 84,Never-married,Post-secondary: Sub-degree course,29
+80 - 84,Never-married,Post-secondary: Degree course,437
+85+,Ever-married,No schooling/‌ Pre-primary,95670
+85+,Ever-married,Primary,78314
+85+,Ever-married,Lower secondary,18356
+85+,Ever-married,Upper secondary,15060
+85+,Ever-married,Post-secondary: Diploma/‌ Certificate,4473
+85+,Ever-married,Post-secondary: Sub-degree course,1421
+85+,Ever-married,Post-secondary: Degree course,7540
+85+,Never-married,No schooling/‌ Pre-primary,2229
+85+,Never-married,Primary,1708
+85+,Never-married,Lower secondary,409
+85+,Never-married,Upper secondary,783
+85+,Never-married,Post-secondary: Diploma/‌ Certificate,129
+85+,Never-married,Post-secondary: Sub-degree course,35
+85+,Never-married,Post-secondary: Degree course,83
